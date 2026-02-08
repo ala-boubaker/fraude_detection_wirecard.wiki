@@ -1,16 +1,9 @@
-Contact
-Alaeddine Boubaker
-Founder – EcoScopeAI
+# 📬 Contact
 
-LinkedIn
-https://www.linkedin.com/in/alaa-boubaker/
+For research collaborations, consulting, or academic partnerships:
 
-Email
-[ala.boubaker@gmail.com](mailto:ala.boubaker@gmail.com)
+Alaeddine Boubaker  
+Fraud Detection & AI Researcher
 
-We welcome:
-
-partnerships
-pilots
-research collaborations
-funding opportunities
+Email: ala.boubaker@gmail.com
+LinkedIn: https://www.linkedin.com/in/alaa-boubaker/
