@@ -6,4 +6,5 @@ Alaeddine Boubaker
 Fraud Detection & AI Researcher
 
 Email: ala.boubaker@gmail.com
+
 LinkedIn: https://www.linkedin.com/in/alaa-boubaker/
